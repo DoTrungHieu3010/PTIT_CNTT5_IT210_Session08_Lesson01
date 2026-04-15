@@ -1,0 +1,4 @@
+Lý do lọt khoảng trắng vào Database:
+Do dùng @NotNull nên chỉ kiểm tra khác null, không kiểm tra chuỗi rỗng hoặc toàn khoảng trắng nên dữ liệu " " vẫn hợp lệ và bị lưu
+Lý do không chặn được request từ Postman và gây lỗi 500:
+Do thiếu @Valid nên Bean Validation không chạy nên dữ liệu sai không bị chặn, đi vào xử lý và có thể gây lỗi 500 thay vì trả về 400
